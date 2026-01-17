@@ -1,0 +1,2 @@
+# Maintenance-predictive-de-la-production-energie-lectrique-par-intelligence-artificielle
+Ce projet présente les travaux réalisés lors de mon stage à l’OCP Group au Maroc, consacrés à l’utilisation des algorithmes d’intelligence artificielle pour la maintenance prédictive de la production d’énergie électrique à la centrale Jorf Lasfar 3. L’objectif : proposer une solution d’aide à la décision basée sur l’historique de la centrale.
